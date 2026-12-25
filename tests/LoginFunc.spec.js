@@ -20,7 +20,7 @@ test('Login Functionality Test', async ({ page }) => {
 
 });
 
-test('Login Functionality with POM', async ({ }) => {
+test('Login Functionality with POM', async ({ page }) => {
 
     const loginPage = new LoginPage(page);
     await loginPage.open();
