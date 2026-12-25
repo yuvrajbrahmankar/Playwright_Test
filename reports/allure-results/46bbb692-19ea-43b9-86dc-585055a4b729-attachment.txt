@@ -1,0 +1,7 @@
+2026-12-18 14:05:20 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-18 14:05:21 ℹ [INFO] Filled field: locator('#password')
+2026-12-18 14:05:23 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-18 14:05:23 ℹ [INFO] Submitted login form
+2026-12-18 14:05:23 ℹ [INFO] Starting product details page verification
+2026-12-18 14:05:24 ℹ [INFO] Clicked on: locator('.inventory_item_name').filter({ hasText: 'Sauce Labs Backpack' })
+2026-12-18 14:05:24 ℹ [INFO] Verified Sauce Labs Backpack product details page

@@ -1,0 +1,5 @@
+2026-12-18 00:33:21 ✖ [ERROR] Login form submission failed: locator.fill: value: expected string, got undefined
+    at LoginPage.fill (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/BasePage.js:179:23)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:52:17
+    at LoginPage.login (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:51:13)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/tests/InventoryPageTest/inventorySecanrio.spec.js:64:5

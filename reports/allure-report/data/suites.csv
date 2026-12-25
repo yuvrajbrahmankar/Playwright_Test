@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","7446","TC_INV_02: every product has a name, price and image","chromium","2026-12-21","passed","2026-12-21","Inventory / Products Module @regression","InventoryPageTest/Inventory.spec.js","",""
+"","12312","TC_INV_01: inventory page title and product count @smoke","chromium","2026-12-21","failed","2026-12-21","Inventory / Products Module @regression","InventoryPageTest/Inventory.spec.js","",""

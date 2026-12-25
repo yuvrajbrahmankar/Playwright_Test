@@ -1,0 +1,8 @@
+2026-12-18 14:04:59 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-18 14:05:00 ℹ [INFO] Filled field: locator('#password')
+2026-12-18 14:05:01 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-18 14:05:01 ℹ [INFO] Submitted login form
+2026-12-18 14:05:01 ℹ [INFO] Starting add single product to cart verification
+2026-12-18 14:05:02 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-18 14:05:02 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-18 14:05:02 ℹ [INFO] Verified Sauce Labs Backpack increased cart badge count to 1

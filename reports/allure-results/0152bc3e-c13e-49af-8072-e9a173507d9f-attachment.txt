@@ -1,0 +1,12 @@
+2026-12-18 14:05:05 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-18 14:05:06 ℹ [INFO] Filled field: locator('#password')
+2026-12-18 14:05:07 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-18 14:05:07 ℹ [INFO] Submitted login form
+2026-12-18 14:05:07 ℹ [INFO] Starting add multiple products verification: Sauce Labs Backpack, Sauce Labs Bike Light, Sauce Labs Onesie
+2026-12-18 14:05:08 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-18 14:05:08 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-18 14:05:09 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-bike-light"]')
+2026-12-18 14:05:09 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-18 14:05:10 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-onesie"]')
+2026-12-18 14:05:10 ℹ [INFO] Added product to cart: Sauce Labs Onesie
+2026-12-18 14:05:10 ℹ [INFO] Verified cart badge count increased to 3

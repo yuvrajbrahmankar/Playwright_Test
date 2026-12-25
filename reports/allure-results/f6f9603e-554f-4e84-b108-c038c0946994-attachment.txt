@@ -1,0 +1,8 @@
+2026-12-18 07:55:35 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-18 07:55:36 ℹ [INFO] Filled field: locator('#password')
+2026-12-18 07:55:37 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-18 07:55:37 ℹ [INFO] Submitted login form
+2026-12-18 07:55:38 ℹ [INFO] Selected option "hilo" in: locator('[data-test="product-sort-container"]')
+2026-12-18 07:55:38 ℹ [INFO] Sorted inventory using option: hilo
+[ '$49.99', '$29.99', '$15.99', '$15.99', '$9.99', '$7.99' ]
+2026-12-18 07:55:38 ℹ [INFO] Verofied inventory product and decending price sort

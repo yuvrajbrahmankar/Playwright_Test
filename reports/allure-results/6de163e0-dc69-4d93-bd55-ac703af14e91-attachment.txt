@@ -1,0 +1,15 @@
+2026-12-18 00:26:16 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-18 00:26:17 ℹ [INFO] Filled field: locator('#password')
+2026-12-18 00:26:18 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-18 00:26:18 ℹ [INFO] Submitted login form
+2026-12-18 00:26:19 ℹ [INFO] Selected option "za" in: locator('[data-test="product-sort-container"]')
+2026-12-18 00:26:19 ℹ [INFO] Sorted inventory using option: za
+[
+  'Test.allTheThings() T-Shirt (Red)',
+  'Sauce Labs Onesie',
+  'Sauce Labs Fleece Jacket',
+  'Sauce Labs Bolt T-Shirt',
+  'Sauce Labs Bike Light',
+  'Sauce Labs Backpack'
+]
+2026-12-18 00:26:19 ℹ [INFO] Verified inventory products and descending name sort

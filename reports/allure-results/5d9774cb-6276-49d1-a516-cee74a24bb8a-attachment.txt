@@ -1,0 +1,6 @@
+2026-12-18 14:05:42 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-18 14:05:43 ℹ [INFO] Filled field: locator('#password')
+2026-12-18 14:05:44 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-18 14:05:44 ℹ [INFO] Submitted login form
+2026-12-18 14:05:44 ℹ [INFO] Starting price verification for Sauce Labs Backpack
+2026-12-18 14:05:44 ℹ [INFO] Verified Sauce Labs Backpack displays price $29.99

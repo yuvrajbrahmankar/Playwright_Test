@@ -1,0 +1,6 @@
+2026-12-18 14:06:03 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-18 14:06:04 ℹ [INFO] Filled field: locator('#password')
+2026-12-18 14:06:05 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-18 14:06:05 ℹ [INFO] Submitted login form
+2026-12-18 14:06:05 ℹ [INFO] Starting price verification for Sauce Labs Onesie
+2026-12-18 14:06:05 ℹ [INFO] Verified Sauce Labs Onesie displays price $7.99

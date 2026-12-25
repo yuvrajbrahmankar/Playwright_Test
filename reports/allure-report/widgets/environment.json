@@ -1,0 +1,1 @@
+[{"values":["qa"],"name":"Environment"},{"values":["https://www.saucedemo.com//"],"name":"Base.URL"},{"values":["chromium"],"name":"Browser"},{"values":["v24.17.0"],"name":"Node.Version"},{"values":["Darwin 27.0.0"],"name":"OS"},{"values":["false"],"name":"CI"},{"values":["2026-12-21T02:36:58.669Z"],"name":"Executed.At"}]

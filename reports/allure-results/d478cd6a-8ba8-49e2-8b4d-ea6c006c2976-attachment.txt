@@ -1,0 +1,12 @@
+2026-12-18 14:06:13 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-18 14:06:14 ℹ [INFO] Filled field: locator('#password')
+2026-12-18 14:06:15 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-18 14:06:15 ℹ [INFO] Submitted login form
+2026-12-18 14:06:15 ℹ [INFO] Starting reset app state verification
+2026-12-18 14:06:16 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-18 14:06:16 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-18 14:06:17 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-bike-light"]')
+2026-12-18 14:06:17 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-18 14:06:18 ℹ [INFO] Clicked on: locator('#react-burger-menu-btn')
+2026-12-18 14:06:19 ℹ [INFO] Clicked on: locator('#reset_sidebar_link')
+2026-12-18 14:06:19 ℹ [INFO] Verified reset app state cleared the cart badge

@@ -1,0 +1,6 @@
+2026-12-18 01:09:24 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-18 01:09:25 ℹ [INFO] Filled field: locator('#password')
+2026-12-18 01:09:26 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-18 01:09:26 ℹ [INFO] Submitted login form
+2026-12-18 01:09:27 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-18 01:09:27 ℹ [INFO] Opened the shopping cart

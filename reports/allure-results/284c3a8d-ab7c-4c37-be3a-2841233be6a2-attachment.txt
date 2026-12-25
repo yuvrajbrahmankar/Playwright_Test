@@ -1,0 +1,6 @@
+2026-12-18 14:05:51 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-18 14:05:53 ℹ [INFO] Filled field: locator('#password')
+2026-12-18 14:05:54 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-18 14:05:54 ℹ [INFO] Submitted login form
+2026-12-18 14:05:54 ℹ [INFO] Starting price verification for Sauce Labs Bolt T-Shirt
+2026-12-18 14:05:54 ℹ [INFO] Verified Sauce Labs Bolt T-Shirt displays price $15.99

@@ -1,0 +1,8 @@
+2026-12-18 14:04:40 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-18 14:04:41 ℹ [INFO] Filled field: locator('#password')
+2026-12-18 14:04:42 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-18 14:04:42 ℹ [INFO] Submitted login form
+2026-12-18 14:04:42 ℹ [INFO] Starting name Z to A sorting verification
+2026-12-18 14:04:43 ℹ [INFO] Selected option "za" in: locator('[data-test="product-sort-container"]')
+2026-12-18 14:04:43 ℹ [INFO] Sorted inventory using option: za
+2026-12-18 14:04:43 ℹ [INFO] Verified name Z to A sorting: Test.allTheThings() T-Shirt (Red), Sauce Labs Onesie, Sauce Labs Fleece Jacket, Sauce Labs Bolt T-Shirt, Sauce Labs Bike Light, Sauce Labs Backpack

@@ -1,0 +1,5 @@
+2026-12-18 13:51:56 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-18 13:51:57 ℹ [INFO] Filled field: locator('#password')
+2026-12-18 13:51:58 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-18 13:51:58 ℹ [INFO] Submitted login form
+2026-12-18 13:51:59 ℹ [INFO] Clicked on: locator('.inventory_item_name').filter({ hasText: 'Sauce Labs Backpack' })

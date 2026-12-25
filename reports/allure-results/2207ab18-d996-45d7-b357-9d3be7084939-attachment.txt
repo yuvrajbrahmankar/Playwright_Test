@@ -1,0 +1,14 @@
+2026-12-18 00:19:48 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-18 00:19:49 ℹ [INFO] Filled field: locator('#password')
+2026-12-18 00:19:50 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-18 00:19:50 ℹ [INFO] Submitted login form
+2026-12-18 00:19:51 ℹ [INFO] Selected option "az" in: locator('[data-test="product-sort-container"]')
+2026-12-18 00:19:51 ℹ [INFO] Sorted inventory using option: az
+[
+  'Sauce Labs Backpack',
+  'Sauce Labs Bike Light',
+  'Sauce Labs Bolt T-Shirt',
+  'Sauce Labs Fleece Jacket',
+  'Sauce Labs Onesie',
+  'Test.allTheThings() T-Shirt (Red)'
+]

@@ -1,0 +1,6 @@
+2026-12-18 14:05:57 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-18 14:05:58 ℹ [INFO] Filled field: locator('#password')
+2026-12-18 14:05:59 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-18 14:05:59 ℹ [INFO] Submitted login form
+2026-12-18 14:05:59 ℹ [INFO] Starting price verification for Sauce Labs Fleece Jacket
+2026-12-18 14:05:59 ℹ [INFO] Verified Sauce Labs Fleece Jacket displays price $49.99

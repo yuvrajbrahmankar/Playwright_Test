@@ -1,0 +1,2 @@
+2026-12-18 08:31:02 ℹ [INFO] Starting cart scanrio with 3
+2026-12-18 08:31:05 ℹ [INFO] Filled field: getByPlaceholder('Username')
