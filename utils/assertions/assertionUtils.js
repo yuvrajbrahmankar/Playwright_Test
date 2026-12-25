@@ -11,6 +11,7 @@ import logger from "../logging/logger.js";
  *
  * For "soft" assertions (collect all failures, fail at the end) use
  * Playwright's built-in `expect.soft(...)` inside your tests.
+ * Playwright
  */
 
 /** Assert two values are strictly equal. */

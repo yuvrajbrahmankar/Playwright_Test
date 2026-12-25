@@ -93,6 +93,7 @@ test.describe("Cart Module @regression", () => {
     await expect(checkoutPage.pageTitle).toHaveText(TITLES.CHECKOUT_INFO);
   });
 
+
   test("TC_CART_09: checkout button navigates to checkout step one", async ({
     inventoryPage,
     cartPage,
