@@ -1,0 +1,6 @@
+2026-12-21 08:51:26 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-21 08:51:26 ℹ [INFO] Filled field: locator('#password')
+2026-12-21 08:51:27 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-21 08:51:27 ℹ [INFO] Submitted login form
+2026-12-21 08:51:27 ℹ [INFO] Starting inventory page title and product count verification
+2026-12-21 08:51:27 ℹ [INFO] Verified inventory title "Products" and product count 6

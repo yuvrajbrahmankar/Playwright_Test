@@ -1,0 +1,6 @@
+2026-12-18 13:51:35 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-18 13:51:36 ℹ [INFO] Filled field: locator('#password')
+2026-12-18 13:51:37 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-18 13:51:37 ℹ [INFO] Submitted login form
+2026-12-18 13:51:38 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-18 13:51:38 ℹ [INFO] Added product to cart: Sauce Labs Backpack

@@ -1,0 +1,6 @@
+2026-12-18 00:42:46 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-18 00:42:47 ℹ [INFO] Filled field: locator('#password')
+2026-12-18 00:42:48 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-18 00:42:48 ℹ [INFO] Submitted login form
+2026-12-18 00:42:49 ℹ [INFO] Selected option "hilo" in: locator('[data-test="product-sort-container"]')
+2026-12-18 00:42:49 ℹ [INFO] Sorted inventory using option: hilo

@@ -1,0 +1,12 @@
+2026-12-18 08:08:40 ℹ [INFO] Starting cart scanrio with
+2026-12-18 08:08:42 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-18 08:08:43 ℹ [INFO] Filled field: locator('#password')
+2026-12-18 08:08:44 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-18 08:08:44 ℹ [INFO] Submitted login form
+2026-12-18 08:08:44 ℹ [INFO] Adding product to cart
+2026-12-18 08:08:45 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-18 08:08:45 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-18 08:08:46 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-bike-light"]')
+2026-12-18 08:08:46 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-18 08:08:47 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-bolt-t-shirt"]')
+2026-12-18 08:08:47 ℹ [INFO] Added product to cart: Sauce Labs Bolt T-Shirt

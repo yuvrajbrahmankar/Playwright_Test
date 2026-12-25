@@ -1,0 +1,6 @@
+2026-12-18 00:42:34 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-18 00:42:35 ℹ [INFO] Filled field: locator('#password')
+2026-12-18 00:42:36 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-18 00:42:36 ℹ [INFO] Submitted login form
+2026-12-18 00:42:37 ℹ [INFO] Selected option "za" in: locator('[data-test="product-sort-container"]')
+2026-12-18 00:42:37 ℹ [INFO] Sorted inventory using option: za

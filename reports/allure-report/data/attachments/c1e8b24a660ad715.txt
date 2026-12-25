@@ -1,0 +1,5 @@
+2026-12-18 13:52:01 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-18 13:52:02 ℹ [INFO] Filled field: locator('#password')
+2026-12-18 13:52:03 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-18 13:52:03 ℹ [INFO] Submitted login form
+2026-12-18 13:52:04 ℹ [INFO] Clicked on: locator('.inventory_item_name').filter({ hasText: 'Sauce Labs Bike Light' })

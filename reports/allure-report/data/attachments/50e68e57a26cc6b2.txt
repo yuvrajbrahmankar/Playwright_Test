@@ -1,0 +1,7 @@
+2026-12-18 14:05:26 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-18 14:05:27 ℹ [INFO] Filled field: locator('#password')
+2026-12-18 14:05:28 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-18 14:05:28 ℹ [INFO] Submitted login form
+2026-12-18 14:05:28 ℹ [INFO] Starting detailed Sauce Labs Bike Light verification
+2026-12-18 14:05:29 ℹ [INFO] Clicked on: locator('.inventory_item_name').filter({ hasText: 'Sauce Labs Bike Light' })
+2026-12-18 14:05:29 ℹ [INFO] Verified Sauce Labs Bike Light name, description, price, and Add to cart button

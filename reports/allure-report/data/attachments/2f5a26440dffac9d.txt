@@ -1,0 +1,5 @@
+2026-12-17 23:53:27 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-17 23:53:28 ℹ [INFO] Filled field: locator('#password')
+2026-12-17 23:53:29 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-17 23:53:29 ℹ [INFO] Submitted login form
+2026-12-17 23:53:29 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html

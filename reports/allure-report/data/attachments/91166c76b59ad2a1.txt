@@ -1,0 +1,15 @@
+2026-12-18 14:05:32 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-18 14:05:33 ℹ [INFO] Filled field: locator('#password')
+2026-12-18 14:05:34 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-18 14:05:34 ℹ [INFO] Submitted login form
+2026-12-18 14:05:34 ℹ [INFO] Starting cart scenario with 3 products
+2026-12-18 14:05:35 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-18 14:05:35 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-18 14:05:37 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-bolt-t-shirt"]')
+2026-12-18 14:05:37 ℹ [INFO] Added product to cart: Sauce Labs Bolt T-Shirt
+2026-12-18 14:05:38 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-onesie"]')
+2026-12-18 14:05:38 ℹ [INFO] Added product to cart: Sauce Labs Onesie
+2026-12-18 14:05:38 ℹ [INFO] Verified cart badge count: 3
+2026-12-18 14:05:39 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-18 14:05:39 ℹ [INFO] Opened the shopping cart
+2026-12-18 14:05:39 ℹ [INFO] Verified cart contents: Sauce Labs Backpack, Sauce Labs Bolt T-Shirt, Sauce Labs Onesie

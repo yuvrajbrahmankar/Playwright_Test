@@ -1,0 +1,5 @@
+2026-12-18 07:52:20 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-18 07:52:21 ℹ [INFO] Filled field: locator('#password')
+2026-12-18 07:52:22 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-18 07:52:22 ℹ [INFO] Submitted login form
+[ '$29.99', '$9.99', '$15.99', '$49.99', '$7.99', '$15.99' ]

@@ -1,0 +1,10 @@
+2026-12-18 14:05:13 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-18 14:05:14 ℹ [INFO] Filled field: locator('#password')
+2026-12-18 14:05:15 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-18 14:05:15 ℹ [INFO] Submitted login form
+2026-12-18 14:05:15 ℹ [INFO] Starting remove product from inventory verification
+2026-12-18 14:05:16 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-18 14:05:16 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-18 14:05:17 ℹ [INFO] Clicked on: locator('[data-test="remove-sauce-labs-backpack"]')
+2026-12-18 14:05:17 ℹ [INFO] Removed product from cart: Sauce Labs Backpack
+2026-12-18 14:05:17 ℹ [INFO] Verified removing Sauce Labs Backpack returned cart badge from 1 to 0

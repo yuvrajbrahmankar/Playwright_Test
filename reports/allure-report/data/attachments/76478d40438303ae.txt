@@ -1,5 +1,0 @@
-2026-12-16 00:41:07 ℹ [INFO] Navigated to: https://www.saucedemo.com/
-2026-12-16 00:41:07 ℹ [INFO] Filled field: getByPlaceholder('Username')
-2026-12-16 00:41:07 ℹ [INFO] Filled field: locator('#password')
-2026-12-16 00:41:07 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
-2026-12-16 00:41:07 ℹ [INFO] Submitted login form

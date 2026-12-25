@@ -1,0 +1,8 @@
+2026-12-18 07:46:12 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-18 07:46:13 ℹ [INFO] Filled field: locator('#password')
+2026-12-18 07:46:14 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-18 07:46:14 ℹ [INFO] Submitted login form
+2026-12-18 07:46:15 ℹ [INFO] Selected option "lohi" in: locator('[data-test="product-sort-container"]')
+2026-12-18 07:46:15 ℹ [INFO] Sorted inventory using option: lohi
+[ '$7.99', '$9.99', '$15.99', '$15.99', '$29.99', '$49.99' ]
+2026-12-18 07:46:15 ℹ [INFO] Verofied inventory product and asscending price sort
