@@ -20,7 +20,7 @@ Chromium browser project. Firefox and WebKit projects can be enabled when needed
 ## Setup
 
 ```bash
-git clone https://github.com/Ranjeetvelocity13/20Jun_Playwright_Framework.git
+git clone https:https://github.com/yuvrajbrahmankar/Playwright_Test.git
 cd 20Jun_Playwright_Framework
 npm ci
 npx playwright install
